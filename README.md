@@ -1,4 +1,7 @@
-# ➗ **CALCULATOR — README.md **
+
+---
+
+# ➗ CALCULATOR — README.md
 
 ```md
 # ➗ Python Calculator
