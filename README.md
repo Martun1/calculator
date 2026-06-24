@@ -1,29 +1,31 @@
-
----
-
-# ➗ CALCULATOR — README.md
-
-```md
 # ➗ Python Calculator
 
-A simple Python calculator for basic arithmetic operations.  
-Created as a fundamentals project to practice functions and input handling.
+A clean and minimal Python calculator supporting basic arithmetic operations.  
+Designed as a fundamentals project to practice functions, input handling, and clean code structure.
 
 ---
 
-## 🔧 Features
+## ✨ Features
 
-- Addition  
-- Subtraction  
-- Multiplication  
-- Division  
-- Error handling  
+- ➕ Addition  
+- ➖ Subtraction  
+- ✖️ Multiplication  
+- ➗ Division  
+- ⚠️ Error handling for invalid input  
 
 ---
 
 ## 🛠 Technologies Used
 
-- Python  
+- **Python 3**
+
+---
+
+## 📁 Project Structure
+
+| File              | Description                     |
+|-------------------|---------------------------------|
+| `calculator.py`   | Main calculator logic           |
 
 ---
 
