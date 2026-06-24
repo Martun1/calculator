@@ -1,7 +1,4 @@
-
----
-
-# ➗ **CALCULATOR — README.md (копирай целия блок)**
+# ➗ **CALCULATOR — README.md **
 
 ```md
 # ➗ Python Calculator
